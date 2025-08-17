@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../style/style.css" />
+  </head>
+
+  <body>
+    <!-- The tailwind CSS CDN has been added in the head -->
+
+    <div class="px-4 py-8 max-w-5xl mx-auto">
+      <div
+        id="cards-container"
+        class="grid w-full grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6"
+      ></div>
+    </div>
+
+    <template id="base-card">
+      <div
+        id="main-container"
+        class="flex justify-between bg-emerald-500 rounded-md overflow-hidden hover:-translate-y-1 hover:shadow-xl transition"
+      >
+        <div class="p-4 space-y-4 text-white">
+          <h1 id="title" class="text-3xl font-bold"></h1>
+          <p id="sub-title" class="text-lg opacity-70"></p>
+        </div>
+
+        <div class="relative">
+          <img loading="lazy" class="w-full object-contain" id="image" />
+          <button
+            id="drop-btn"
+            class="absolute bottom-6 right-4 rounded-full bg-white h-10 w-10 text-xl hover:scale-105 transition shadow-xl"
+          >
+            &#9654;
+          </button>
+        </div>
+      </div>
+    </template>
+  </body>
+  <link rel="stylesheet" href="../javascript/js.js" />
+</html>

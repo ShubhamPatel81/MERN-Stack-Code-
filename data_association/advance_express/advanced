@@ -1,0 +1,10 @@
+jab bhi aap kisi bhi ejs page ko dekhenge waha pr aapko kisi prakar ka koi bhi message dena hai , wo kahalata flash message , they are more like good looking alerts, warning and descriptions .
+
+for flash----__------
+
+1)  install connect-flash
+2) make sure you put connect class in a app.use function
+3) kisi bhi rout me aapko flash create create kerna hai 
+
+** WITHOUT EXPRESS SESSION WE CANNOT flash
+

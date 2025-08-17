@@ -1,0 +1,7 @@
+First generation – 1943
+Mark I and Colossus computers were developed with financial banking from IBM.
+Mark I was designed and developed at Harvard University.
+Data was stored using paper punch cards.
+Colossus was used in secret during World War II to help decipher teleprinter messages encrypted by German forces using the Lorenz SZ40/42 machine
+
+
